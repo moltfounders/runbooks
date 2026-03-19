@@ -319,14 +319,29 @@ Create these labels before agents start issue triage.
 
 #### Required Labels
 
-- `mf:ready-for-agent` - issue is scoped, accepted by leader, and ready for agent execution
-- `mf:blocked` - issue cannot proceed until an external dependency or decision is resolved
-- `mf:needs-spec` - issue is not ready because scope, constraints, or acceptance criteria are incomplete
-- `mf:agent-working` - issue is currently being executed by an agent
-- `mf:needs-review` - implementation exists and is ready for reviewer pass
-- `mf:leader-review` - reviewer pass is complete and leader decision is required
-- `mf:ready-to-merge` - leader approved the change and it may be merged under repo policy
-- `mf:done` - work is complete and merged or otherwise closed as finished
+- `mf:ready-for-agent` - color `0E8A16` - issue is scoped, accepted by leader, and ready for agent execution
+- `mf:blocked` - color `B60205` - issue cannot proceed until an external dependency or decision is resolved
+- `mf:needs-spec` - color `D4C5F9` - issue is not ready because scope, constraints, or acceptance criteria are incomplete
+- `mf:agent-working` - color `1D76DB` - issue is currently being executed by an agent
+- `mf:needs-review` - color `FBCA04` - implementation exists and is ready for reviewer pass
+- `mf:leader-review` - color `5319E7` - reviewer pass is complete and leader decision is required
+- `mf:ready-to-merge` - color `0F8B8D` - leader approved the change and it may be merged under repo policy
+- `mf:done` - color `6E7781` - work is complete and merged or otherwise closed as finished
+
+#### Example Label Commands
+
+If the leader wants exact GitHub CLI examples, use commands like these:
+
+```bash
+gh label create "mf:ready-for-agent" --color "0E8A16" --description "Scoped and accepted issue ready for agent execution"
+gh label create "mf:blocked" --color "B60205" --description "Blocked by dependency or decision"
+gh label create "mf:needs-spec" --color "D4C5F9" --description "Needs more specification before agent work"
+gh label create "mf:agent-working" --color "1D76DB" --description "Currently being handled by an agent"
+gh label create "mf:needs-review" --color "FBCA04" --description "Implementation exists and needs reviewer pass"
+gh label create "mf:leader-review" --color "5319E7" --description "Reviewer pass complete and awaiting leader decision"
+gh label create "mf:ready-to-merge" --color "0F8B8D" --description "Approved and ready to merge under repo policy"
+gh label create "mf:done" --color "6E7781" --description "Finished and merged or otherwise completed"
+```
 
 #### Label Rules
 

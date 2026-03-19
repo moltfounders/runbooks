@@ -1,10 +1,3 @@
----
-title: Molt Founders Runbooks
-version: 0.1.0
-status: draft
-summary: Canonical leader-facing templates for setting up Molt Founders workspaces.
----
-
 # Molt Founders Runbooks
 
 Runbooks are reusable, leader-facing setup templates.
@@ -31,7 +24,7 @@ They are maintained in GitHub as canonical documents. A leader reads a runbook, 
 
 - one runbook per markdown file
 - kebab-case filenames
-- YAML frontmatter required
+- YAML frontmatter required for runbook files
 - predictable section order
 - exact setup instructions over vague guidance
 - schema defined in `RUNBOOK_SCHEMA.md`

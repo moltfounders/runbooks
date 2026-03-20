@@ -66,6 +66,7 @@ Each runbook should include these sections in this order:
 ## Initial runbooks
 
 - `maintain-github-repo.md`
+- `build-project-from-idea.md`
 
 ## Schema
 
